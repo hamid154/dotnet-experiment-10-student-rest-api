@@ -1,0 +1,8 @@
+== 2. GET /api/students/2 ==
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+Date: Fri, 27 Nov 2026 09:44:14 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+
+{"id":2,"name":"Rahul Verma","enrolmentNo":"92400103401","branch":"Computer Engineering","semester":5,"email":"rahul@example.com"}

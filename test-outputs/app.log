@@ -1,0 +1,40 @@
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5020
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/hatch/workspace/dotnet-experiments/Ex-10-StudentAPI/StudentApi
+info: StudentApi.Middleware.RequestLoggingMiddleware[0]
+      Request: GET /api/students
+info: StudentApi.Middleware.RequestLoggingMiddleware[0]
+      Response: GET /api/students -> 200
+info: StudentApi.Middleware.RequestLoggingMiddleware[0]
+      Request: GET /api/students
+info: StudentApi.Middleware.RequestLoggingMiddleware[0]
+      Response: GET /api/students -> 200
+info: StudentApi.Middleware.RequestLoggingMiddleware[0]
+      Request: GET /api/students/2
+info: StudentApi.Middleware.RequestLoggingMiddleware[0]
+      Response: GET /api/students/2 -> 200
+info: StudentApi.Middleware.RequestLoggingMiddleware[0]
+      Request: POST /api/students
+info: StudentApi.Middleware.RequestLoggingMiddleware[0]
+      Response: POST /api/students -> 201
+info: StudentApi.Middleware.RequestLoggingMiddleware[0]
+      Request: PUT /api/students/5
+info: StudentApi.Middleware.RequestLoggingMiddleware[0]
+      Response: PUT /api/students/5 -> 204
+info: StudentApi.Middleware.RequestLoggingMiddleware[0]
+      Request: DELETE /api/students/5
+info: StudentApi.Middleware.RequestLoggingMiddleware[0]
+      Response: DELETE /api/students/5 -> 204
+info: StudentApi.Middleware.RequestLoggingMiddleware[0]
+      Request: GET /api/students/5
+info: StudentApi.Middleware.RequestLoggingMiddleware[0]
+      Response: GET /api/students/5 -> 404
+info: StudentApi.Middleware.RequestLoggingMiddleware[0]
+      Request: POST /api/students
+info: StudentApi.Middleware.RequestLoggingMiddleware[0]
+      Response: POST /api/students -> 400

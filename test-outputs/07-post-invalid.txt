@@ -1,0 +1,8 @@
+== 7. POST invalid (validation) ==
+HTTP/1.1 400 Bad Request
+Content-Type: application/problem+json; charset=utf-8
+Date: Fri, 27 Nov 2026 09:44:15 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+
+{"type":"https://tools.ietf.org/html/rfc9110#section-15.5.1","title":"One or more validation errors occurred.","status":400,"errors":{"Name":["Name must be between 3 and 50 characters."],"Email":["Enter a valid email address."],"Branch":["Branch is required."],"Semester":["Semester must be between 1 and 8."],"EnrolmentNo":["Enrolment number must be between 5 and 12 characters."]},"traceId":"00-c3eb2611780daf81019f02197d4e1c65-02d1d6dfb5d72155-00"}

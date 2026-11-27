@@ -1,0 +1,9 @@
+== 3. POST /api/students ==
+HTTP/1.1 201 Created
+Content-Type: application/json; charset=utf-8
+Date: Fri, 27 Nov 2026 09:44:14 GMT
+Server: Kestrel
+Location: http://localhost:5020/api/Students/5
+Transfer-Encoding: chunked
+
+{"id":5,"name":"Neha Sharma","enrolmentNo":"92400103404","branch":"Computer Engineering","semester":5,"email":"neha@example.com"}

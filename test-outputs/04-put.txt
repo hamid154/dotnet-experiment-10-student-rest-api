@@ -1,0 +1,5 @@
+== 4. PUT /api/students/5 ==
+HTTP/1.1 204 No Content
+Date: Fri, 27 Nov 2026 09:44:14 GMT
+Server: Kestrel
+
